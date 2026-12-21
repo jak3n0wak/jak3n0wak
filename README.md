@@ -21,10 +21,8 @@ Cybersecurity student who learns by building. I run my own Linux homelab and wor
 ## Featured projects
 | Project | What it is |
 |---|---|
-| [nuc-homelab](https://github.com/[username]/nuc-homelab) | Intel NUC running headless Debian: Jellyfin, network-wide ad blocking, and Minecraft Java and Bedrock servers |
-| [tryhackme-writeups](https://github.com/[username]/tryhackme-writeups) | What I learned in each room and the commands I used (no flags) |
-| [python-projects](https://github.com/[username]/python-projects) | Small Python programs from my programming coursework |
-| [optional: another repo](https://github.com/[username]/[repo]) | [one line on what it is] |
+| [nuc-homelab](https://github.com/jak3n0wak/nuc-homelab) | Intel NUC running headless Debian: Jellyfin, network-wide ad blocking, and Minecraft Java and Bedrock servers |
+| [tryhackme-writeups](https://github.com/jak3n0wak/tryhackme-writeups) | What I learned in each room and the commands I used (no flags) |
 
 ## Contact
 - LinkedIn: https://www.linkedin.com/in/jake-nowak-9400b8370/
